@@ -1,0 +1,1 @@
+"""Mini Expense Agent package."""
